@@ -14,8 +14,12 @@ const playfair = Playfair_Display({
   display: "swap",
 });
 
+// O domínio sem "www" redireciona para o com "www": usamos o endereço final em
+// canonical, Open Graph e dados estruturados, igual ao sitemap.xml e robots.txt.
+const SITE_URL = "https://www.assispianos.com.br";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://assispianos.com.br"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Assis Pianos | Afinação, Restauração, Transporte e Venda em Fortaleza",
     template: "%s | Assis Pianos",
@@ -41,7 +45,7 @@ export const metadata: Metadata = {
     title: "Assis Pianos | Especialistas em Pianos em Fortaleza",
     description:
       "Venda, restauração, conserto, afinação e transporte de pianos com atendimento premium em Fortaleza e Região Metropolitana.",
-    url: "https://assispianos.com.br",
+    url: SITE_URL,
     siteName: "Assis Pianos",
     locale: "pt_BR",
     type: "website",
@@ -76,7 +80,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               name: "Assis Pianos",
               description:
                 "Serviços especializados em pianos: venda, restauração, conserto, afinação e transporte em Fortaleza.",
-              url: "https://assispianos.com.br",
+              url: SITE_URL,
+              image: `${SITE_URL}/images/hero-piano-2.jpg`,
+              logo: `${SITE_URL}/images/assis-logo.jpg`,
+              foundingDate: "1984",
               telephone: "+5585996224425",
               email: "otpianos@yahoo.com.br",
               address: {
@@ -87,6 +94,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 addressCountry: "BR",
                 neighborhood: "Meireles",
               },
+              areaServed: "Fortaleza e Região Metropolitana",
               openingHours: ["Mo-Fr 08:00-20:00", "Sa 08:00-12:00"],
               sameAs: ["https://www.instagram.com/assispianos/"],
             }),

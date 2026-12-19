@@ -8,7 +8,7 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
-  
+
   body {
     @apply bg-brand-cream text-brand-wood;
   }
@@ -44,11 +44,11 @@
   .nav-link {
     @apply relative overflow-hidden;
   }
-  
+
   .nav-link::after {
     @apply content-[''] absolute bottom-0 left-0 w-full h-[1px] bg-brand-champagne origin-right scale-x-0 transition-transform duration-300 ease-out;
   }
-  
+
   .nav-link:hover::after {
     @apply origin-left scale-x-100;
   }
@@ -57,16 +57,38 @@
   .btn-shimmer {
     @apply relative overflow-hidden;
   }
-  
+
   .btn-shimmer::after {
     @apply content-[''] absolute top-0 -left-[100%] w-1/2 h-full bg-gradient-to-r from-transparent via-white/40 to-transparent skew-x-[-20deg];
   }
-  
+
   .btn-shimmer:hover::after {
     @apply animate-shimmer;
   }
 
   .whatsapp-pulse::before {
     @apply content-[''] absolute inset-0 rounded-full bg-[#25D366] animate-pulse-ring z-[-1];
+  }
+}
+
+/* Entrada do topo da página: só CSS, roda no primeiro paint sem esperar o JavaScript */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.reveal-immediate {
+  animation: reveal-up 0.5s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-immediate {
+    animation: none;
   }
 }
