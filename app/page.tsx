@@ -10,6 +10,9 @@ import { FaqSection } from "@/components/sections/FaqSection";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { FloatingWhatsApp } from "@/components/sections/FloatingWhatsApp";
 
+// Regera a página uma vez por dia para manter os "anos de tradição" atualizados.
+export const revalidate = 86400;
+
 export default function HomePage() {
   return (
     <div className="relative min-h-screen bg-brand-cream text-brand-wood">

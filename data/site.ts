@@ -1,14 +1,25 @@
+const FOUNDED_YEAR = 1984;
+
+/**
+ * Anos de tradição contados a partir de 1984. A página é regerada todo dia
+ * (revalidate em app/page.tsx), então o número vira sozinho a cada ano novo.
+ */
+export const yearsOfTradition = new Date().getFullYear() - FOUNDED_YEAR;
+
 export const businessInfo = {
   name: "Assis Pianos",
   tagline: "Desde 1984 — tradição, música e elegância",
-  foundedYear: 1984,
+  foundedYear: FOUNDED_YEAR,
   city: "Fortaleza - CE",
   phoneDisplay: "(85) 9 9622-4425",
   phoneDigits: "5585996224425",
   email: "otpianos@yahoo.com.br",
   instagramHandle: "@assispianos",
   instagramUrl: "https://www.instagram.com/assispianos/",
-  whatsappUrl: "https://wa.me/5585996224425",
+  // Mensagem já preenchida: o cliente só toca em enviar e a loja sabe que veio do site.
+  whatsappUrl: `https://wa.me/5585996224425?text=${encodeURIComponent(
+    "Olá! Vim pelo site da Assis Pianos e gostaria de um orçamento.",
+  )}`,
   address: "Av. Rui Barbosa, 780 - Meireles, Fortaleza - CE",
   hoursWeek: "Seg a Sex 08h–20h",
   hoursSaturday: "Sáb 08h–12h",
@@ -28,7 +39,7 @@ export const navItems = [
 export const heroHighlights = [
   {
     title: "Tradição desde 1984",
-    description: "Mais de 42 anos dedicados à arte de cuidar de pianos com excelência em Fortaleza.",
+    description: `Mais de ${yearsOfTradition} anos dedicados à arte de cuidar de pianos com excelência em Fortaleza.`,
   },
   {
     title: "Atendimento Artesanal",
@@ -76,7 +87,7 @@ export const services: ServiceItem[] = [
 ];
 
 export const stats = [
-  { value: 42, suffix: "+", label: "Anos de tradição" },
+  { value: yearsOfTradition, suffix: "+", label: "Anos de tradição" },
   { value: 500, suffix: "+", label: "Pianos atendidos" },
   { value: 100, suffix: "%", label: "Foco no cliente" },
 ];
@@ -106,7 +117,7 @@ export const galleryItems = [
 ];
 
 export const reasons = [
-  "Diagnóstico técnico criterioso antes de qualquer execução — mais de 42 anos de experiência em cada avaliação.",
+  `Diagnóstico técnico criterioso antes de qualquer execução — mais de ${yearsOfTradition} anos de experiência em cada avaliação.`,
   "Equipe local em Fortaleza com atendimento próximo, agendamento ágil e acompanhamento transparente.",
   "Tradição familiar desde 1984 — cuidado artesanal em cada detalhe para proteger valor, timbre e durabilidade.",
 ];

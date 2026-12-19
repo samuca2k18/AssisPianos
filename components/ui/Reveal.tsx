@@ -7,9 +7,22 @@ type RevealProps = {
   children: ReactNode;
   delay?: number;
   className?: string;
+  /**
+   * Para o topo da página (hero): a entrada roda só com CSS, então o conteúdo
+   * já vem visível no HTML do servidor e não espera o JavaScript carregar.
+   */
+  immediate?: boolean;
 };
 
-export function Reveal({ children, delay = 0, className = "" }: RevealProps) {
+export function Reveal({ children, delay = 0, className = "", immediate = false }: RevealProps) {
+  if (immediate) {
+    return (
+      <div className={`reveal-immediate ${className}`.trim()} style={{ animationDelay: `${delay}s` }}>
+        {children}
+      </div>
+    );
+  }
+
   return (
     <motion.div
       className={className}

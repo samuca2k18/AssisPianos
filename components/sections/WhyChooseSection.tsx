@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
-import { reasons, businessInfo } from "@/data/site";
+import { reasons, businessInfo, yearsOfTradition } from "@/data/site";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
@@ -15,7 +15,7 @@ export function WhyChooseSection() {
           <article className="h-full rounded-[2rem] border border-brand-parchment bg-white p-9 md:p-12 shadow-sm">
             <SectionHeading
               eyebrow="Por Que Escolher a Assis Pianos"
-              title="42 anos de atendimento técnico e transparente"
+              title={`${yearsOfTradition} anos de atendimento técnico e transparente`}
               description="Cada serviço é conduzido com o método profissional que cultivamos desde 1984 — segurança ao instrumento e tranquilidade ao cliente."
             />
 
@@ -49,7 +49,7 @@ export function WhyChooseSection() {
               </h3>
               <p className="mt-6 text-[15px] leading-[1.8] text-white/80">
                 Do primeiro contato à entrega final, trabalhamos com foco na integridade do instrumento e em decisões
-                técnicas baseadas em mais de 42 anos de experiência.
+                técnicas baseadas em mais de {yearsOfTradition} anos de experiência.
               </p>
             </div>
 
