@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AtSign, Clock3, MapPin, MessageCircle, PhoneCall } from "lucide-react";
+import { AtSign, Clock3, Mail, MapPin, MessageCircle, PhoneCall } from "lucide-react";
 import { businessInfo, yearsOfTradition } from "@/data/site";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -49,7 +49,7 @@ export function ContactSection() {
                   className="group inline-flex items-center gap-4 text-brand-wood/80 transition-colors duration-300 hover:text-brand-champagne"
                 >
                   <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-brand-champagne/30 bg-brand-light text-brand-champagne transition-all duration-300 group-hover:border-brand-champagne/50 group-hover:bg-brand-champagne/10">
-                    <AtSign size={18} />
+                    <Mail size={18} />
                   </span>
                   {businessInfo.email}
                 </Link>
@@ -64,12 +64,17 @@ export function ContactSection() {
                   </span>
                   {businessInfo.instagramHandle}
                 </Link>
-                <div className="inline-flex items-start gap-4 text-brand-wood/60">
-                  <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-brand-champagne/30 bg-brand-light text-brand-champagne">
+                <Link
+                  href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group inline-flex items-start gap-4 text-brand-wood/80 transition-colors duration-300 hover:text-brand-champagne"
+                >
+                  <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-brand-champagne/30 bg-brand-light text-brand-champagne transition-all duration-300 group-hover:border-brand-champagne/50 group-hover:bg-brand-champagne/10">
                     <MapPin size={18} />
                   </span>
                   <span className="pt-3">{businessInfo.address}</span>
-                </div>
+                </Link>
               </div>
 
               {/* Map */}

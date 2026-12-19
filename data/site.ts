@@ -16,7 +16,10 @@ export const businessInfo = {
   email: "otpianos@yahoo.com.br",
   instagramHandle: "@assispianos",
   instagramUrl: "https://www.instagram.com/assispianos/",
-  whatsappUrl: "https://wa.me/5585996224425",
+  // Mensagem já preenchida: o cliente só toca em enviar e a loja sabe que veio do site.
+  whatsappUrl: `https://wa.me/5585996224425?text=${encodeURIComponent(
+    "Olá! Vim pelo site da Assis Pianos e gostaria de um orçamento.",
+  )}`,
   address: "Av. Rui Barbosa, 780 - Meireles, Fortaleza - CE",
   hoursWeek: "Seg a Sex 08h–20h",
   hoursSaturday: "Sáb 08h–12h",

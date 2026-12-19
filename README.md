@@ -36,7 +36,3 @@ Abra http://localhost:3000.
 | Seções da página | `components/sections/` |
 | Título, descrição e dados para o Google | `app/layout.tsx` |
 | Imagens e vídeos | `public/images/`, `public/videos/` |
-
-## Observação
-
-As pastas `src/`, `index.html` e `vite.config.js` são de uma versão antiga do site em Vite e não são usadas pelo Next.js.
