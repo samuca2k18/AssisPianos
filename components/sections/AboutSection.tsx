@@ -1,4 +1,4 @@
-import { aboutTopics } from "@/data/site";
+import { aboutTopics, yearsOfTradition } from "@/data/site";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
@@ -47,7 +47,7 @@ export function AboutSection() {
 
             <p className="mt-6 text-[15px] leading-[1.8] text-white/80">
               Fundada em 1984, a Assis Pianos é referência em Fortaleza no cuidado profissional de pianos.
-              Cada serviço carrega o conhecimento acumulado em mais de 42 anos de dedicação ao instrumento.
+              Cada serviço carrega o conhecimento acumulado em mais de {yearsOfTradition} anos de dedicação ao instrumento.
             </p>
 
             <div className="mt-10 grid gap-4">

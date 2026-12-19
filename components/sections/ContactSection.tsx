@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { AtSign, Clock3, MapPin, MessageCircle, PhoneCall } from "lucide-react";
-import { businessInfo } from "@/data/site";
+import { businessInfo, yearsOfTradition } from "@/data/site";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
@@ -20,7 +20,7 @@ export function ContactSection() {
               <SectionHeading
                 eyebrow="Contato Rápido"
                 title="Fale com a equipe Assis Pianos"
-                description="Atendimento personalizado com mais de 42 anos de experiência para orçamento e orientação sobre seu piano."
+                description={`Atendimento personalizado com mais de ${yearsOfTradition} anos de experiência para orçamento e orientação sobre seu piano.`}
               />
 
               <div className="mt-10 grid gap-5 text-[15px]">

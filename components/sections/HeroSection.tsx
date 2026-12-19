@@ -66,8 +66,8 @@ export function HeroSection() {
       {/* Main Content */}
       <Container className="relative z-10 flex min-h-screen flex-col justify-center pb-24 pt-32">
         <div className="max-w-4xl">
-          {/* Eyebrow Badge */}
-          <Reveal>
+          {/* Eyebrow Badge — "immediate": aparece já no HTML, sem esperar o JavaScript */}
+          <Reveal immediate>
             <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-brand-champagne/30 bg-white/10 px-5 py-2.5 backdrop-blur-md shadow-sm">
               <span className="inline-block h-2 w-2 rounded-full bg-brand-champagne animate-pulse" />
               <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-brand-champagne">
@@ -81,7 +81,7 @@ export function HeroSection() {
           </Reveal>
 
           {/* Headline */}
-          <Reveal delay={0.1}>
+          <Reveal immediate delay={0.1}>
             <h1 className="font-display text-[2.6rem] leading-[1.06] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-[5.2rem]">
               Desde 1984 trazendo{" "}
               <span className="text-brand-champagne">tradição, música</span>
@@ -92,7 +92,7 @@ export function HeroSection() {
           </Reveal>
 
           {/* Decorative line */}
-          <Reveal delay={0.15}>
+          <Reveal immediate delay={0.15}>
             <div className="mt-8 flex items-center gap-4">
               <div className="h-px w-20 bg-gradient-to-r from-brand-champagne to-transparent" />
               <span className="text-[11px] font-medium uppercase tracking-[0.2em] text-brand-champagne/80">
@@ -102,7 +102,7 @@ export function HeroSection() {
           </Reveal>
 
           {/* Subheadline */}
-          <Reveal delay={0.2}>
+          <Reveal immediate delay={0.2}>
             <p className="mt-8 max-w-2xl text-base leading-[1.8] text-white/80 sm:text-lg md:text-xl">
               Venda, restauração, afinação e transporte com atendimento artesanal.
               Seu instrumento tratado com o cuidado e a excelência que merece.
@@ -110,7 +110,7 @@ export function HeroSection() {
           </Reveal>
 
           {/* CTAs */}
-          <Reveal delay={0.3}>
+          <Reveal immediate delay={0.3}>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
                 href={businessInfo.whatsappUrl}
@@ -132,7 +132,7 @@ export function HeroSection() {
           </Reveal>
 
           {/* Highlight Cards */}
-          <Reveal delay={0.4}>
+          <Reveal immediate delay={0.4}>
             <div className="mt-16 grid gap-4 sm:grid-cols-3">
               {heroHighlights.map((item) => (
                 <div
